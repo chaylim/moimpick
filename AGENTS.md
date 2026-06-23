@@ -1,5 +1,29 @@
-<!-- BEGIN:nextjs-agent-rules -->
-# This is NOT the Next.js you know
+﻿# AGENTS.md
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
-<!-- END:nextjs-agent-rules -->
+## Product
+이 프로젝트는 친구들끼리 날짜, 시간, 위치를 정해 약속을 잡는 모바일 우선 웹앱이다.
+앱 이름은 MoimPick이다.
+핵심 경험은 "링크 공유 → 닉네임 입력 → 날짜/시간 투표 → 장소 투표 → 결과 확인 → 최종 약속 확정"이다.
+
+## Tech stack
+- Next.js App Router
+- TypeScript
+- Tailwind CSS
+- 모바일 우선 UI
+- 처음에는 mock data로 개발한다.
+- 나중에 Supabase 또는 Postgres를 연결한다.
+
+## UX rules
+- 회원가입 없이 투표 가능해야 한다.
+- 친구들이 30초 안에 투표를 끝낼 수 있어야 한다.
+- 날짜, 시간, 장소 후보가 한눈에 보여야 한다.
+- 모바일에서 버튼과 카드가 누르기 쉬워야 한다.
+- 결과 화면에서는 가장 좋은 날짜와 장소를 명확히 추천한다.
+- 카카오톡으로 공유하기 쉬운 초대장 느낌의 톤을 사용한다.
+
+## Engineering rules
+- 변경 전에 짧은 계획을 먼저 말한다.
+- 새 라이브러리를 추가하기 전에 이유를 설명한다.
+- 비밀키는 절대 커밋하지 않는다.
+- 처음에는 DB, 로그인, 지도 API 없이 mock data로 구현한다.
+- 가능하면 변경 후 npm run lint와 npm run build를 실행한다.
